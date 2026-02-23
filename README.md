@@ -65,7 +65,6 @@ flowchart LR
 
 ## 🛠️ Tecnologías
 
-> *(Adapta esta sección al stack que elijas para el proyecto)*
 
 **Frontend**
 - React.js / Vue.js
